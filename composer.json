@@ -1,0 +1,15 @@
+{
+    "name": "admin/lv3",
+    "autoload": {
+        "psr-4": {
+            "Admin\\Lv3Main\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "EvgenySharp",
+            "email": "shkola-24a@mail.ru"
+        }
+    ],
+    "require": {}
+}
